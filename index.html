@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Create Account</title>
+
+    <style>
+      /* Global styles */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f2f2f2;
+        min-height: 100vh;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        padding: 20px;
+      }
+
+      /* Form container */
+      form {
+        width: 100%;
+        max-width: 500px;
+        background-color: #fff;
+        padding: 25px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      fieldset {
+        border: none;
+      }
+
+      legend {
+        font-size: 1.5rem;
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+
+      /* Form groups */
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        margin-bottom: 15px;
+      }
+
+      label {
+        font-weight: 500;
+      }
+
+      input,
+      select {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 1rem;
+      }
+
+      input:focus,
+      select:focus {
+        outline: 2px solid #1414a7;
+        border-color: #1414a7;
+      }
+
+      /* Contact options */
+      .contact-info {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 20px;
+      }
+
+      .radio-group {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+      }
+
+      .radio-group label,
+      .terms label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+      }
+
+      .radio-group input,
+      .terms input {
+        width: auto;
+        margin: 0;
+      }
+
+      /* Submit button */
+      button {
+        width: 100%;
+        padding: 12px;
+        background-color: rgb(20, 20, 167);
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        font-size: 1rem;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background-color: #0d0d80;
+      }
+
+      /* Responsive design */
+      @media (max-width: 480px) {
+        form {
+          padding: 18px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <form action="TargetPage.html" method="post">
+      <fieldset>
+        <legend>Create your account</legend>
+
+        <div class="form-group">
+          <label for="name">Full name:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your full name"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password:</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter your password"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone:</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Enter your phone number"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="birthdate">Birth date:</label>
+          <input type="date" id="birthdate" name="birthdate" />
+        </div>
+
+        <div class="form-group">
+          <label for="country">Country:</label>
+          <select id="country" name="country" required>
+            <option value="">Select your country</option>
+            <option value="us">United States</option>
+            <option value="ca">Canada</option>
+            <option value="uk">United Kingdom</option>
+            <option value="jo">Jordan</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferred contact</legend>
+
+        <div class="contact-info">
+          <div class="radio-group">
+            <label for="contact-email">
+              <input
+                type="radio"
+                id="contact-email"
+                name="contact"
+                value="email"
+                checked
+              />
+              Email
+            </label>
+
+            <label for="contact-phone">
+              <input
+                type="radio"
+                id="contact-phone"
+                name="contact"
+                value="phone"
+              />
+              Phone
+            </label>
+          </div>
+
+          <div class="terms">
+            <label for="terms">
+              <input
+                type="checkbox"
+                id="terms"
+                name="terms"
+                value="accepted"
+                required
+              />
+              I accept the terms and conditions
+            </label>
+          </div>
+        </div>
+      </fieldset>
+
+      <button type="submit">Create account</button>
+    </form>
+  </body>
+</html>
